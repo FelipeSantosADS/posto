@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 0.9em;
+}
+
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+input[type="month"] {
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background: #333;
+  color: white;
+  font-size: 0.9em;
+}
+
+button {
+  padding: 6px 10px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+
+button:hover {
+  background: #555;
+}
+
+.btn-small {
+  font-size: 0.75em;
+  padding: 5px 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  font-size: 0.85em;
+}
+
+th,
+td {
+  border: 1px solid #444;
+  padding: 5px 2px;
+  text-align: center;
+}
+
+th {
+  background-color: #333;
+  font-weight: normal;
+}
+
+input[type="number"] {
+  width: 90%;
+  padding: 4px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: #2a2a2a;
+  color: #fff;
+  text-align: center;
+  font-size: 0.85em;
+}
+
+.resumo {
+  background: #252525;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 0.9em;
+}
+
+.resumo p {
+  margin: 6px 0;
+}
+
+#saldoFinal {
+  font-weight: bold;
+}
+
+#status {
+  font-weight: bold;
+}

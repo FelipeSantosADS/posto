@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Controle de Caixa Mensal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Controle de Caixa</h1>
+
+      <div class="controls">
+        <label>
+          Mês e Ano:
+          <input type="month" id="mesAno" />
+        </label>
+        <button onclick="gerarTabela()">Carregar Mês</button>
+        <button onclick="exportarJSON()" class="btn-small">Salvar Dados</button>
+        <button onclick="carregarDados()" class="btn-small">
+          Carregar Dados
+        </button>
+      </div>
+
+      <table id="tabelaCaixa">
+        <thead>
+          <tr>
+            <th>Dia</th>
+            <th>Dinheiro</th>
+            <th>PIX</th>
+            <th>Cartões</th>
+            <th>Vales</th>
+            <th>Produto</th>
+            <th>Sistema</th>
+            <th>Saldo</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div class="resumo">
+        <h3>Resumo do Mês</h3>
+        <p><strong>Saldo Final:</strong> R$<span id="saldoFinal">0,00</span></p>
+        <p><strong>Status:</strong> <span id="status">Em dia</span></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
